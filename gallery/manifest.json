@@ -1,6 +1,19 @@
 {
-  "generated": "2026-11-25T05:02:41.052Z",
+  "generated": "2026-11-30T02:43:24.176Z",
   "images": [
+    {
+      "file": "ai-agent-zalo-oa-tra-loi-khach-24-7-20261130024324.png",
+      "svg": "ai-agent-zalo-oa-tra-loi-khach-24-7-20261130024324.svg",
+      "title": "AI Agent + Zalo OA: Trả lời khách 24/7",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "🤖",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-11-30T02:43:24.175Z"
+    },
     {
       "file": "ai-dao-nguoc-chuyen-mon-20261125050240.png",
       "svg": "ai-dao-nguoc-chuyen-mon-20261125050240.svg",
@@ -1181,17 +1194,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-10-29T07:49:52.938Z"
-    },
-    {
-      "file": "test-concurrency-1-20261029074926.png",
-      "svg": "test-concurrency-1-20261029074926.svg",
-      "title": "Test concurrency 1",
-      "theme": "clay",
-      "layout": "list",
-      "size": "800x800",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-10-29T07:49:27.040Z"
     }
   ]
 }
