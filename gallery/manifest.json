@@ -1,6 +1,19 @@
 {
-  "generated": "2026-11-30T05:08:41.316Z",
+  "generated": "2026-11-30T12:02:08.057Z",
   "images": [
+    {
+      "file": "bat-dau-voi-ai-agent-lo-trinh-7-ngay-20261130120207.png",
+      "svg": "bat-dau-voi-ai-agent-lo-trinh-7-ngay-20261130120207.svg",
+      "title": "Bat dau voi AI Agent - Lo trinh 7 ngay",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "🤖",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-11-30T12:02:08.056Z"
+    },
     {
       "file": "he-thong-tu-dong-chay-mai-khong-ngu-20261130050841.png",
       "svg": "he-thong-tu-dong-chay-mai-khong-ngu-20261130050841.svg",
@@ -1185,17 +1198,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-10-29T08:09:37.469Z"
-    },
-    {
-      "file": "3-thoi-quen-nho-moi-sang-20261029080912.png",
-      "svg": "3-thoi-quen-nho-moi-sang-20261029080912.svg",
-      "title": "3 Thói quen nhỏ mỗi sáng",
-      "theme": "aurora",
-      "layout": "quote",
-      "size": "1200x630",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-10-29T08:09:12.866Z"
     }
   ]
 }
