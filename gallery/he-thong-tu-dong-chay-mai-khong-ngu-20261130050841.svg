@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Noto Sans, DejaVu Sans, Segoe UI, Helvetica Neue, Arial, sans-serif" role="img">
+<title>Hệ thống tự động chạy mãi không ngủ</title>
+<defs><linearGradient id="g-aurora-345" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2980"/><stop offset="1" stop-color="#26d0ce"/></linearGradient></defs>
+<rect width="1080" height="1350" fill="url(#g-aurora-345)"/>
+<circle cx="950" cy="243" r="173" fill="#ffffff26"/>
+<circle cx="130" cy="1242" r="238" fill="#ffffff26"/>
+<circle cx="810" cy="1148" r="76" fill="#ffffff26"/>
+<text x="76" y="505" font-size="20" font-weight="700" letter-spacing="4" text-anchor="start" fill="#ffffffd9" opacity="0.92">VĂN HỈ OFFICIAL</text>
+<text x="76" y="602" font-size="86" font-weight="800" letter-spacing="-1" text-anchor="start" fill="#ffffff" font-family="Noto Sans, DejaVu Sans, Segoe UI, Helvetica Neue, Arial, sans-serif">Hệ thống tự động</text>
+<text x="76" y="699" font-size="86" font-weight="800" letter-spacing="-1" text-anchor="start" fill="#ffffff" font-family="Noto Sans, DejaVu Sans, Segoe UI, Helvetica Neue, Arial, sans-serif">chạy mãi không ngủ</text>
+<text x="76" y="797" font-size="34" font-weight="400" text-anchor="start" fill="#ffffffd9" font-family="Noto Sans, DejaVu Sans, Segoe UI, Helvetica Neue, Arial, sans-serif">Xây một lần, chạy mãi mãi</text>
+<rect x="76" y="1249" width="59" height="6" rx="3" fill="#ffe08a"/>
+<text x="76" y="1274" font-size="15" font-weight="600" fill="#ffffffd9">AI Agent - Văn Hỉ</text>
+</svg>
