@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-01T12:17:47.919Z",
+  "generated": "2026-12-01T12:18:16.407Z",
   "images": [
+    {
+      "file": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121816.png",
+      "svg": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121816.svg",
+      "title": "One-human business - Kinh doanh 1 người với AI Agent",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-01T12:18:16.406Z"
+    },
     {
       "file": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121747.png",
       "svg": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121747.svg",
@@ -1191,17 +1204,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-02T08:02:34.975Z"
-    },
-    {
-      "file": "meo-doc-nhanh-bo-thoi-quen-doc-tham-20261102080046.png",
-      "svg": "meo-doc-nhanh-bo-thoi-quen-doc-tham-20261102080046.svg",
-      "title": "Mẹo đọc nhanh: Bỏ thói quen đọc thầm",
-      "theme": "sunset",
-      "layout": "list",
-      "size": "1080x1350",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-11-02T08:00:46.496Z"
     }
   ]
 }
