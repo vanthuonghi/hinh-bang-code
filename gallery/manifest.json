@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-01T05:08:01.306Z",
+  "generated": "2026-12-01T12:17:47.919Z",
   "images": [
+    {
+      "file": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121747.png",
+      "svg": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121747.svg",
+      "title": "One-human business - Kinh doanh 1 người với AI Agent",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-01T12:17:47.918Z"
+    },
     {
       "file": "ai-khong-lam-chung-ta-giong-may-20261201050801.png",
       "svg": "ai-khong-lam-chung-ta-giong-may-20261201050801.svg",
@@ -1189,17 +1202,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-02T08:00:46.496Z"
-    },
-    {
-      "file": "doanh-nghiep-nho-co-can-ai-agent-20261102075755.png",
-      "svg": "doanh-nghiep-nho-co-can-ai-agent-20261102075755.svg",
-      "title": "Doanh nghiệp nhỏ có cần AI Agent?",
-      "theme": "aurora",
-      "layout": "quote",
-      "size": "1080x1350",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-11-02T07:57:55.932Z"
     }
   ]
 }
