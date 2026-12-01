@@ -1,6 +1,19 @@
 {
-  "generated": "2026-11-30T12:02:08.057Z",
+  "generated": "2026-12-01T05:08:01.306Z",
   "images": [
+    {
+      "file": "ai-khong-lam-chung-ta-giong-may-20261201050801.png",
+      "svg": "ai-khong-lam-chung-ta-giong-may-20261201050801.svg",
+      "title": "AI không làm chúng ta giống máy",
+      "theme": "aurora",
+      "layout": "left",
+      "size": "1080x1350",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-01T05:08:01.305Z"
+    },
     {
       "file": "bat-dau-voi-ai-agent-lo-trinh-7-ngay-20261130120207.png",
       "svg": "bat-dau-voi-ai-agent-lo-trinh-7-ngay-20261130120207.svg",
@@ -1187,17 +1200,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-02T07:57:55.932Z"
-    },
-    {
-      "file": "3-thoi-quen-nho-moi-sang-20261029080937.png",
-      "svg": "3-thoi-quen-nho-moi-sang-20261029080937.svg",
-      "title": "3 Thói quen nhỏ mỗi sáng",
-      "theme": "aurora",
-      "layout": "quote",
-      "size": "1200x630",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-10-29T08:09:37.469Z"
     }
   ]
 }
