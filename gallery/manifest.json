@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-02T12:07:38.071Z",
+  "generated": "2026-12-02T12:13:10.429Z",
   "images": [
+    {
+      "file": "ai-agent-viet-bai-blog-dang-len-website-20261202121310.png",
+      "svg": "ai-agent-viet-bai-blog-dang-len-website-20261202121310.svg",
+      "title": "AI Agent viết bài blog, đăng lên website",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-02T12:13:10.428Z"
+    },
     {
       "file": "ai-agent-viet-bai-blog-dang-len-website-20261202120737.png",
       "svg": "ai-agent-viet-bai-blog-dang-len-website-20261202120737.svg",
@@ -1197,17 +1210,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-03T07:00:34.282Z"
-    },
-    {
-      "file": "bo-thoi-quen-doc-tham-20261103065025.png",
-      "svg": "bo-thoi-quen-doc-tham-20261103065025.svg",
-      "title": "Bỏ thói quen đọc thầm",
-      "theme": "sunset",
-      "layout": "quote",
-      "size": "1200x630",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-11-03T06:50:25.494Z"
     }
   ]
 }
