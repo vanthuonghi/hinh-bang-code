@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-02T05:12:18.869Z",
+  "generated": "2026-12-02T12:07:38.071Z",
   "images": [
+    {
+      "file": "ai-agent-viet-bai-blog-dang-len-website-20261202120737.png",
+      "svg": "ai-agent-viet-bai-blog-dang-len-website-20261202120737.svg",
+      "title": "AI Agent viết bài blog, đăng lên website",
+      "theme": "aurora",
+      "layout": "quote",
+      "size": "1200x630",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-02T12:07:38.070Z"
+    },
     {
       "file": "tu-dong-tao-noi-dung-voi-ai-agent-20261202051218.png",
       "svg": "tu-dong-tao-noi-dung-voi-ai-agent-20261202051218.svg",
@@ -1195,17 +1208,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-03T06:50:25.494Z"
-    },
-    {
-      "file": "3-cong-viec-nen-tu-dong-hoa-ngay-20261102080402.png",
-      "svg": "3-cong-viec-nen-tu-dong-hoa-ngay-20261102080402.svg",
-      "title": "3 công việc nên tự động hóa ngay",
-      "theme": "sunset",
-      "layout": "list",
-      "size": "1080x1350",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-11-02T08:04:02.823Z"
     }
   ]
 }
