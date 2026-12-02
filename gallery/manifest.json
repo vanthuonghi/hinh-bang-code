@@ -1,6 +1,19 @@
 {
-  "generated": "2026-12-01T12:18:16.407Z",
+  "generated": "2026-12-02T05:12:18.869Z",
   "images": [
+    {
+      "file": "tu-dong-tao-noi-dung-voi-ai-agent-20261202051218.png",
+      "svg": "tu-dong-tao-noi-dung-voi-ai-agent-20261202051218.svg",
+      "title": "Tự động tạo nội dung với AI Agent",
+      "theme": "sunset",
+      "layout": "left",
+      "size": "1080x1350",
+      "pattern": "orb",
+      "emoji": "",
+      "issue": null,
+      "user": "vanthuonghi",
+      "date": "2026-12-02T05:12:18.868Z"
+    },
     {
       "file": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121816.png",
       "svg": "one-human-business-kinh-doanh-1-nguoi-voi-ai-age-20261201121816.svg",
@@ -1193,17 +1206,6 @@
       "issue": null,
       "user": "vanthuonghi",
       "date": "2026-11-02T08:04:02.823Z"
-    },
-    {
-      "file": "kien-thuc-ap-dung-moi-la-suc-manh-20261102080234.png",
-      "svg": "kien-thuc-ap-dung-moi-la-suc-manh-20261102080234.svg",
-      "title": "Kiến thức áp dụng mới là sức mạnh",
-      "theme": "aurora",
-      "layout": "quote",
-      "size": "1080x1350",
-      "issue": null,
-      "user": "vanthuonghi",
-      "date": "2026-11-02T08:02:34.975Z"
     }
   ]
 }
